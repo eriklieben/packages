@@ -1,7 +1,7 @@
 # Packages the prebuilt Linux release of erikterm (https://github.com/eriklieben/erikterm).
 pkgname=erikterm
-_tag=1.3.0
-pkgver=1.3.0
+_tag=1.4.0
+pkgver=1.4.0
 pkgrel=1
 pkgdesc="GPU terminal with tabs, splits, git worktrees and coding-agent status"
 arch=(x86_64)
@@ -16,7 +16,7 @@ optdepends=(
 )
 options=(!strip !debug)
 source=("erikterm-linux-x64-$_tag.tar.gz::https://github.com/eriklieben/packages/releases/download/erikterm-v$_tag/erikterm-linux-x64.tar.gz")
-sha256sums=('b7d67d092a8336236005b018879e1a6a26c313c3a318bd048d6824db9a9befb9')
+sha256sums=('c439c4f1a936c549bd5a3f574589f1832a8eb647522ada17fd3e9015410ed847')
 
 package() {
     cd erikterm
