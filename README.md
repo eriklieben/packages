@@ -66,7 +66,7 @@ Update with `scoop update <package>`, or everything with `scoop update *`. To re
 
 ### Windows without administrator rights
 
-Corporate laptop? The [installer](https://github.com/eriklieben/packages/releases/download/erikterm-v1.5.0/erikterm-win-x64-setup.exe) installs erikterm into your user profile and needs no administrator rights. It is not code-signed, so Windows may warn before it runs, and company application-control policies can still block it.
+Corporate laptop? The [installer](https://github.com/eriklieben/packages/releases/download/erikterm-v1.6.0/erikterm-win-x64-setup.exe) installs erikterm into your user profile and needs no administrator rights. It is not code-signed, so Windows may warn before it runs, and company application-control policies can still block it.
 
 ## How this repository works
 
