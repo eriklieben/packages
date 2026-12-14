@@ -1,12 +1,12 @@
 {
-    "version": "1.8.0",
+    "version": "1.8.1",
     "description": "GPU terminal with tabs, splits, git worktrees and coding-agent status",
     "homepage": "https://github.com/eriklieben/erikterm",
     "license": "MIT",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/eriklieben/packages/releases/download/erikterm-v1.8.0/erikterm-win-x64.zip",
-            "hash": "bff009b5c355655098c27f00141201de1e636876c42bb4f300a124295d2fc586"
+            "url": "https://github.com/eriklieben/packages/releases/download/erikterm-v1.8.1/erikterm-win-x64.zip",
+            "hash": "b48ad116b6ae13eff54b25a17746d97499fea747b5eff7a8aa38e315ecaf9d2c"
         }
     },
     "extract_dir": "erikterm",
